@@ -2,7 +2,7 @@
   "mcpServers": {
     "glimpin": {
       "type": "http",
-      "url": "https://glimpin.com/mcp"
+      "url": "https://test.glimpin.com/mcp"
     }
   }
 }

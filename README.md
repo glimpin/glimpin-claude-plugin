@@ -1,10 +1,10 @@
 # Glimpin for Claude
 
-Ask Claude what happened on your construction sites, and it answers from your Ring cameras.
+Claude checks what is coming on your construction sites against your Ring cameras, and tells you what needs you.
 
 ## Use it
 
-Add the plugin, then press Connect on its Glimpin connector and sign in with the email of your Glimpin account. Ask in your own words, for example "what happened on site yesterday?". Claude opens the photos itself and names the camera and time behind every answer.
+Add the plugin, then press Connect on its Glimpin connector and sign in with the email of your Glimpin account. Ask in your own words, for example "what's coming on my sites this week?". Claude opens the photos itself and names the camera and time behind every answer.
 
 ## Data
 

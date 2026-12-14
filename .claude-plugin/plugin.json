@@ -1,7 +1,7 @@
 {
   "name": "glimpin",
   "displayName": "Glimpin",
-  "version": "0.2.0",
-  "description": "See what happened on your construction sites through your Ring cameras. Claude reads Glimpin's photos and activity, looks at the photos itself, and tells you what it can and can't see.",
+  "version": "0.5.0",
+  "description": "Stay one step ahead on your construction sites. Claude reads your Ring cameras through Glimpin, checks what is coming against the photos, and tells you what needs you.",
   "author": { "name": "Glimpin" }
 }

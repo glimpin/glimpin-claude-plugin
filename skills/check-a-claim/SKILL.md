@@ -37,11 +37,11 @@ Context helps you know where and when to look. It never replaces the cameras.
 
 - get_camera_status for the whole period, then go week by week for a longer claim.
 - Find the evidence for each item:
-  - people and crew: get_day_summary (crew first and last seen, most people at once);
-  - vehicles and deliveries: get_day_summary (when vehicles were on site), then browse_events
-  with type vehicle around that time (arrival, departure, what was unloaded);
-  - work done: machines from get_day_summary, and get_full_size_photos with a camera_id and a
-  time before and after the claimed work, to compare;
+  - people and crew: get_day_summary (crew first and last seen), then the photos to count them;
+  - vehicles and deliveries: browse_events with type vehicle around the claimed time (arrival,
+  departure, what was unloaded);
+  - work done and machines: get_full_size_photos with a camera_id and a time before and after the
+  claimed work, to compare;
   - anything else: browse_events around the claimed time.
 - Decide each item: seen, not seen, or can't tell.
 - For each finding, note the photo_id of the photo that proves it.

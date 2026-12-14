@@ -51,8 +51,8 @@ drywall, finishes), and the work the papers say was done this week.
 - get_full_size_photos with each camera_id at a time near the end of the last day of the week,
 and at the same time on the day before the week started. Each pair comes from the same camera,
 so from the same spot: your before and after photos. Judge the stage yourself from them.
-- Find this week's work: get_day_summary for each day (vehicles and machines on site,
-materials delivered) is a lead, and browse_events covers the rest.
+- Find this week's work: browse_events for each day (vehicle events for deliveries) and
+get_day_summary (the crew's hours) are leads; the photos decide.
 - For each stage decide: done, in progress, not started, or not visible on the cameras (most
 inside work). For each piece of work this week: seen or not seen.
 - For each finding, note the photo_id of the photo that proves it.
