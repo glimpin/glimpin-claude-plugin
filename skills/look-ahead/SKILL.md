@@ -35,8 +35,8 @@ you found it, such as "Maple Street: concrete pour, Thursday 8:00 (supplier's em
 
 ## 3. Check each item on the cameras
 
-For each item, look at the site as it stands now: get_full_size_photos with each camera_id
-and the latest time, and the recent events around it.
+For each item, look at the site as it stands: get_full_size_photos with each camera_id and
+the latest time inside the site's working hours, and the recent events around it.
 
 - Work or an inspection coming: is the stage before it finished, and is the area clear?
 - A delivery coming: is the access open, is there room to unload, and is a crew expected on

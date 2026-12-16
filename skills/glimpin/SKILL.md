@@ -33,6 +33,7 @@ When the user agrees, create a scheduled task:
 - When: every working day, 30 minutes before the earliest working hours of their sites, in
 the sites' time zone.
 - Prompt: "Run my Glimpin look-ahead for all my sites."
+- Notification: on, to the user's phone, so each look-ahead reaches them when it is ready.
 
 ## What the cameras can and can't tell
 
