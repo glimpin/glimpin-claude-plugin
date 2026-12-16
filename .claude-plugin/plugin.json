@@ -1,7 +1,7 @@
 {
   "name": "glimpin",
   "displayName": "Glimpin",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "Stay one step ahead on your construction sites. Claude reads your Ring cameras through Glimpin, checks what is coming against the photos, and tells you what needs you.",
   "author": { "name": "Glimpin" }
 }

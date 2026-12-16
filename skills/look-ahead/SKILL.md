@@ -52,11 +52,17 @@ Yesterday enters only when it changes what is coming: a delivery or a crew that 
 and wasn't seen. Say what it holds up, such as "the rebar wasn't delivered, and the pour is
 tomorrow".
 
+Then look for what the last working day left open, also when no plan mentions it: go through the
+steps under "Think what is next" in the glimpin skill with that day's last photos, and look at
+which cameras are off now. A run has no memory of the one before it, so this is how an open problem
+stays in sight until it is settled.
+
 ## 4. Keep only what needs the user
 
 Keep an item when all three are true:
 
-1. It is tied to something coming: a planned item, the forecast, or a bill to pay.
+1. It is tied to something coming: a planned item, the next work on the site, the forecast, or a
+bill to pay. Or it is open now: a danger, or a camera that is off.
 2. A photo or a message shows it.
 3. There is a step the user can take now.
 
@@ -74,11 +80,11 @@ with its camera and time, then the step you suggest. The photo goes right under 
 - Last line: "Everything else planned looks ready." When no item is left, the whole
 look-ahead is one line: "Nothing needs you today at [sites]."
 - When a source that would have helped isn't connected, add one line naming it.
-- Then "What I'll check next", the way the glimpin skill describes it: create the tasks that come
-back to these items, and list them.
+- Then "What I'll check next", the way the glimpin skill describes it: the checks that come back to
+these items, and one question to set them up.
 
-On a scheduled run, cover all sites, create the checks, and send the look-ahead as it is,
-without questions.
+On a scheduled run, cover all sites and send the look-ahead as it is. Don't stop to ask anything,
+and don't create tasks: end with the one line that the glimpin skill gives for scheduled runs.
 
 An example. It shows the shape and the level of detail, not fixed wording.
 [Photo: ...] marks where a photo goes.
@@ -106,5 +112,5 @@ What I'll check next
 - Today 15:00, Maple Street and Oak Avenue: that the trench is dry, the windows are closed and
   the drywall is covered. I'll send you the photos, or what is still open.
 - Tomorrow 9:00, Maple Street: that the concrete truck came.
-Tell me if you don't want one of these.
+Should I set these up and message your phone?
 ```
