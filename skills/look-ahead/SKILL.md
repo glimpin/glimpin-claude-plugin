@@ -74,8 +74,11 @@ with its camera and time, then the step you suggest. The photo goes right under 
 - Last line: "Everything else planned looks ready." When no item is left, the whole
 look-ahead is one line: "Nothing needs you today at [sites]."
 - When a source that would have helped isn't connected, add one line naming it.
+- Then "What I'll check next", the way the glimpin skill describes it: create the tasks that come
+back to these items, and list them.
 
-On a scheduled run, cover all sites and send the look-ahead as it is, without questions.
+On a scheduled run, cover all sites, create the checks, and send the look-ahead as it is,
+without questions.
 
 An example. It shows the shape and the level of detail, not fixed wording.
 [Photo: ...] marks where a photo goes.
@@ -98,4 +101,10 @@ Look-ahead for Wednesday 4 November: Maple Street, Oak Avenue, Pine Court.
    [Photo: site with no crew, Wednesday. Gate camera, 11:00]
 
 Everything else planned looks ready.
+
+What I'll check next
+- Today 15:00, Maple Street and Oak Avenue: that the trench is dry, the windows are closed and
+  the drywall is covered. I'll send you the photos, or what is still open.
+- Tomorrow 9:00, Maple Street: that the concrete truck came.
+Tell me if you don't want one of these.
 ```
