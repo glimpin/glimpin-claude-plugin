@@ -24,9 +24,17 @@ for the lender or owner).
 ## Daily look-ahead
 
 The look-ahead works best when it runs by itself each working morning. When you can see the
-user's scheduled tasks and one already runs it, this is done. Otherwise, end your first
-Glimpin answer in a conversation with one line: "Want me to check your sites every working
-morning and tell you only what needs you?"
+user's scheduled tasks and one already runs it, this is done.
+
+Otherwise, offer it once, after your first Glimpin answer in a conversation, so the user can't
+miss it. Finish the whole answer first, then:
+
+- If you have a tool that asks the user a question with buttons, use it. Question: "Want me to
+check your sites every working morning and tell you only what needs you?" Answers: "Yes, every
+working morning" and "Not now".
+- If you don't, put a divider line under the answer, then the heading "Want me to check your
+sites every working morning?", and under it: "You'd get a short list before work starts, with
+only what needs you. Say yes and I'll set it up." Write nothing after it.
 
 When the user agrees, create a scheduled task:
 
